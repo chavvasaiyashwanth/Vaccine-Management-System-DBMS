@@ -1,0 +1,11 @@
+# Compiled Java files
+*.class
+
+# Bin directory
+bin/
+
+# VS Code settings
+.vscode/
+
+# External libraries
+lib/*.jar
